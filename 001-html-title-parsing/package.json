@@ -1,0 +1,16 @@
+{
+  "name": "mastra-provider-html-title-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "test": "vitest run --no-cache --maxWorkers=1 provider-html-title.test.ts"
+  },
+  "devDependencies": {
+    "@ai-sdk/openai-compatible": "3.0.106",
+    "ai": "7.1.7",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  }
+}
