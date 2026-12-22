@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@hono/node-server": "2.1.13",
+    "@mastra/core": "1.91.0",
+    "@mastra/hono": "1.7.33",
+    "@mastra/libsql": "1.35.1",
+    "@mastra/server": "1.91.0",
+    "hono": "5.0.5",
+    "zod": "4.6.7"
+  }
+}
