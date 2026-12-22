@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@mastra/libsql": "1.35.1",
+    "@mastra/memory": "1.45.0"
+  },
+  "name": "om-queue-reproduction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node repro.mjs",
+    "matrix": "node matrix.mjs"
+  }
+}
