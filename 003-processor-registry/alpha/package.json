@@ -1,0 +1,8 @@
+{
+  "name": "mastra-processor-repro-alpha",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mastra/core": "1.92.0-alpha.2"
+  }
+}
