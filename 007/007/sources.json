@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://httpbin.org/image/png",
+    "mediaType": "image/png",
+    "bytes": 8090,
+    "sha256": "541a1ef5373be3dc49fc542fd9a65177b664aec01c8d8608f99e6ec95577d8c1"
+  },
+  {
+    "url": "https://www.w3.org/Icons/w3c_home.png",
+    "mediaType": "image/png",
+    "bytes": 1848,
+    "sha256": "590608bf256237f22d84bbab2a0a1afc0d4f20db6350bbac2c6841f1f3e13b01"
+  },
+  {
+    "url": "https://tile.openstreetmap.org/0/0/0.png",
+    "mediaType": "image/png",
+    "bytes": 6725,
+    "sha256": "109722facb0459991ce2c9983b3ae40232e84be7273aaa454071b50049e3d88b"
+  },
+  {
+    "url": "https://dummyimage.com/100x100.png",
+    "mediaType": "image/png",
+    "bytes": 271,
+    "sha256": "879fd9dddce20e1dbc7bf7af7eb3fcf0766512d4e761e4d0fd1987d588acedf8"
+  },
+  {
+    "url": "https://placehold.co/100x100.png",
+    "mediaType": "image/png",
+    "bytes": 1015,
+    "sha256": "f64ec81ea974d876334e84baee0dbd9f084f9b1fc4f5eaaab2e94b4653f96222"
+  },
+  {
+    "url": "https://quickchart.io/qr?text=hello",
+    "mediaType": "image/png",
+    "bytes": 305,
+    "sha256": "2cce67aea05d0f0d90a5ce9c2e7ee00486f1a125c2477c6b61de2b065b0f2dd7"
+  },
+  {
+    "url": "https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=hello",
+    "mediaType": "image/png",
+    "bytes": 296,
+    "sha256": "f98e27b8d18eaefe4880acdca28bcbfd45976f65dbcee3096f13b7b4d4fe870e"
+  },
+  {
+    "url": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png",
+    "mediaType": "image/png",
+    "bytes": 5969,
+    "sha256": "5776cd87617eacec3bc00ebcf530d1924026033eda852f706c1a675a98915826"
+  },
+  {
+    "url": "https://www.python.org/static/community_logos/python-logo.png",
+    "mediaType": "image/png",
+    "bytes": 45187,
+    "sha256": "ea0e73137c1c8561e91241771e3c81e5b3e8f5ab2cbfdad1a00d8eea524815fa"
+  },
+  {
+    "url": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+    "mediaType": "image/png",
+    "bytes": 7249,
+    "sha256": "6d6ef7bede0416b6ebee2014be5852576dbce89235fe16ea5c44ed01bd522132"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+    "mediaType": "image/png",
+    "bytes": 224566,
+    "sha256": "c4e870d358d64ce677e958c156d0e3fba466993d8e915fc81c5dc64937a9b696"
+  },
+  {
+    "url": "https://www.w3.org/Icons/valid-html401.png",
+    "mediaType": "image/png; qs=0.7",
+    "bytes": 1890,
+    "sha256": "d6ee3145e78499df6796544d253af8ade2cbf1bfc7aa9e5018b896f979147e10"
+  }
+]

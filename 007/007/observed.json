@@ -1,0 +1,1442 @@
+[
+  {
+    "stage": "before",
+    "i": 0,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 0,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 0,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 0,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 0,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 0,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 1,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 1,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 1,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 1,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 1,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 1,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 2,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 2,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 2,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 2,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 2,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 2,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 3,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 3,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 3,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 3,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 3,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 3,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 4,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 4,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 4,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 4,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 4,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 4,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 5,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 5,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 5,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 5,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 5,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 5,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 6,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 6,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 6,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 6,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 6,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 6,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 7,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 7,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 7,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 7,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 7,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 7,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 8,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 8,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 8,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 8,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 8,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 8,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 9,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 9,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 9,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 9,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 9,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 9,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 10,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 10,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 10,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 10,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 10,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 10,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 11,
+    "variant": "original",
+    "mediaType": "image/png; qs=0.7",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 11,
+    "variant": "original",
+    "mediaType": "image/png; qs=0.7",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "before",
+    "i": 11,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG; qs=0.7",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 11,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG; qs=0.7",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 11,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png; qs=0.7",
+    "method": "generate",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "before",
+    "i": 11,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png; qs=0.7",
+    "method": "stream",
+    "count": 2,
+    "parts": 0,
+    "match": false
+  },
+  {
+    "stage": "after",
+    "i": 0,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 0,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 0,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 0,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 0,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 0,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 1,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 1,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 1,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 1,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 1,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 1,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 2,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 2,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 2,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 2,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 2,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 2,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 3,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 3,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 3,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 3,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 3,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 3,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 4,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 4,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 4,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 4,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 4,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 4,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 5,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 5,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 5,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 5,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 5,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 5,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 6,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 6,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 6,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 6,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 6,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 6,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 7,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 7,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 7,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 7,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 7,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 7,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 8,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 8,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 8,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 8,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 8,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 8,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 9,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 9,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 9,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 9,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 9,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 9,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 10,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 10,
+    "variant": "original",
+    "mediaType": "image/png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 10,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 10,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 10,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 10,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 11,
+    "variant": "original",
+    "mediaType": "image/png; qs=0.7",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 11,
+    "variant": "original",
+    "mediaType": "image/png; qs=0.7",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 11,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG; qs=0.7",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 11,
+    "variant": "IMAGE/PNG",
+    "mediaType": "IMAGE/PNG; qs=0.7",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 11,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png; qs=0.7",
+    "method": "generate",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  },
+  {
+    "stage": "after",
+    "i": 11,
+    "variant": "Image/Png",
+    "mediaType": "Image/Png; qs=0.7",
+    "method": "stream",
+    "count": 2,
+    "parts": 1,
+    "match": true
+  }
+]

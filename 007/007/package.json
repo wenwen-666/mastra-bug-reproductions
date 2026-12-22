@@ -1,0 +1,17 @@
+{
+  "name": "mastra-image-replay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node run.mjs",
+    "matrix": "node run.mjs --matrix",
+    "download": "node download.mjs",
+    "test": "node --test unit.mjs"
+  },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@ai-sdk/anthropic": "3.0.150",
+    "@ai-sdk/openai": "3.0.149",
+    "zod": "4.6.7"
+  }
+}
