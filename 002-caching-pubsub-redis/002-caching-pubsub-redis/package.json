@@ -1,0 +1,10 @@
+{
+  "name": "caching-pubsub-redis-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "test": "node --experimental-transform-types redis.mjs"
+  },
+  "dependencies": { "redis": "5.10.0" }
+}
