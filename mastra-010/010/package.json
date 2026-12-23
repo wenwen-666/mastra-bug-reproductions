@@ -1,0 +1,13 @@
+{
+  "name": "mastra-repro-010",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node repro.mjs",
+    "test:fixed": "node repro.mjs --fixed"
+  },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "zod": "4.6.7"
+  }
+}
