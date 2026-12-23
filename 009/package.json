@@ -1,0 +1,21 @@
+{
+  "name": "mastra-repro-009",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.16.0" },
+  "scripts": {
+    "repro": "node --import ./offline.mjs minimal.mts",
+    "typecheck": "tsc --strict --noEmit --skipLibCheck --target es2022 --module esnext --moduleResolution bundler minimal.mts repro.mts unit.mts",
+    "test": "node run.mjs",
+    "unit": "node --import ./offline.mjs unit.mts"
+  },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@ai-sdk/provider-v5": "npm:@ai-sdk/provider@2.0.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}
