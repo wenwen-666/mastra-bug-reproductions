@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@mastra/core": "^1.91.0",
+    "@mastra/server": "^1.91.0",
+    "zod": "^4.6.7"
+  }
+}
