@@ -1,0 +1,56 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN eaa9006c-3965-4b37-8614-e0336854e41b
+PUBLISH workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b true
+PUBLISH workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b true
+PUBLISH workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b true
+PUBLISH workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b true
+PUBLISH workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b true
+workflow success { n: 2 } 1798114578528
+agent 16440937-b378-4d4c-8f20-5c440f53d970 OK 1798114578706
+before syncraw:workflow.control 0 604800
+before syncraw:agent.control.16440937-b378-4d4c-8f20-5c440f53d970 0 86400
+before syncraw:workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b 0 604800
+before syncraw:workflows-finish 0 604800
+before syncraw:scheduler 0 604800
+before syncraw:agent.stream.16440937-b378-4d4c-8f20-5c440f53d970 7 86400
+before syncraw:workflows 0 604800
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114578367003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114578512000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.16440937-b378-4d4c-8f20-5c440f53d970:counter',
+    n: 1798114578603006
+  }
+]
+CLEAR outer agent.stream.16440937-b378-4d4c-8f20-5c440f53d970 1798114582250
+DBERR pubsub:agent.stream.16440937-b378-4d4c-8f20-5c440f53d970:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic agent.stream.16440937-b378-4d4c-8f20-5c440f53d970
+CLEAR outer agent.control.16440937-b378-4d4c-8f20-5c440f53d970 1798114582253
+DBERR pubsub:agent.control.16440937-b378-4d4c-8f20-5c440f53d970:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic agent.control.16440937-b378-4d4c-8f20-5c440f53d970
+CLEAR outer agent.control.16440937-b378-4d4c-8f20-5c440f53d970.ack 1798114582253
+DBERR pubsub:agent.control.16440937-b378-4d4c-8f20-5c440f53d970.ack:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic agent.control.16440937-b378-4d4c-8f20-5c440f53d970.ack
+short syncraw:workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b 0 604795
+short syncraw:scheduler 0 604795
+short syncraw:agent.stream.16440937-b378-4d4c-8f20-5c440f53d970 7 86395
+short syncraw:workflows 0 604795
+short syncraw:workflow.control 0 604795
+short syncraw:agent.control.16440937-b378-4d4c-8f20-5c440f53d970 0 86395
+short syncraw:workflows-finish 0 604795
+CLEAR outer workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b 1798114608517
+DBERR pubsub:workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b
+after syncraw:workflow.events.v2.eaa9006c-3965-4b37-8614-e0336854e41b 0 604767
+after syncraw:scheduler 0 604767
+after syncraw:agent.stream.16440937-b378-4d4c-8f20-5c440f53d970 7 86368
+after syncraw:workflows 0 604767
+after syncraw:workflow.control 0 604767
+after syncraw:agent.control.16440937-b378-4d4c-8f20-5c440f53d970 0 86368
+after syncraw:workflows-finish 0 604767

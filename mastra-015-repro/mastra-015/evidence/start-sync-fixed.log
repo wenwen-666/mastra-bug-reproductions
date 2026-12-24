@@ -1,0 +1,48 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 9d8ea791-4510-40ba-912d-8af2685a1f9a
+workflow success { n: 2 } 1798114562079
+agent 2993c669-0403-49c3-93df-eb22defbea65 OK 1798114562301
+before syncfixed:agent.stream.2993c669-0403-49c3-93df-eb22defbea65 2 86400
+before syncfixed:agent.control.2993c669-0403-49c3-93df-eb22defbea65 0 86400
+before syncfixed:workflows 0 604799
+before syncfixed:workflow.control 0 604799
+before syncfixed:workflows-finish 0 604799
+before syncfixed:scheduler 0 604799
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114561845003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114562044000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.2993c669-0403-49c3-93df-eb22defbea65:counter',
+    n: 1798114562170006
+  }
+]
+CLEAR outer agent.stream.2993c669-0403-49c3-93df-eb22defbea65 1798114566169
+DBERR pubsub:agent.stream.2993c669-0403-49c3-93df-eb22defbea65:counter attempt to write a readonly database
+CLEAR inner agent.stream.2993c669-0403-49c3-93df-eb22defbea65 1798114566171
+CLEAR outer agent.control.2993c669-0403-49c3-93df-eb22defbea65 1798114566171
+DBERR pubsub:agent.control.2993c669-0403-49c3-93df-eb22defbea65:counter attempt to write a readonly database
+CLEAR inner agent.control.2993c669-0403-49c3-93df-eb22defbea65 1798114566171
+CLEAR outer agent.control.2993c669-0403-49c3-93df-eb22defbea65.ack 1798114566171
+DBERR pubsub:agent.control.2993c669-0403-49c3-93df-eb22defbea65.ack:counter attempt to write a readonly database
+CLEAR inner agent.control.2993c669-0403-49c3-93df-eb22defbea65.ack 1798114566171
+LOG clear
+LOG clear
+LOG clear
+short syncfixed:workflows 0 604794
+short syncfixed:workflow.control 0 604794
+short syncfixed:workflows-finish 0 604794
+short syncfixed:scheduler 0 604794
+CLEAR outer workflow.events.v2.9d8ea791-4510-40ba-912d-8af2685a1f9a 1798114592055
+DBERR pubsub:workflow.events.v2.9d8ea791-4510-40ba-912d-8af2685a1f9a:counter attempt to write a readonly database
+CLEAR inner workflow.events.v2.9d8ea791-4510-40ba-912d-8af2685a1f9a 1798114592057
+LOG clear
+after syncfixed:workflows 0 604767
+after syncfixed:workflow.control 0 604767
+after syncfixed:workflows-finish 0 604767
+after syncfixed:scheduler 0 604767

@@ -1,0 +1,48 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 2c65c2e0-4ca8-4632-ab29-329841331de3
+workflow success { n: 2 } 1798114562158
+agent 031a85f6-5d80-4031-afef-aa063aae4736 OK 1798114562431
+before rejectfixed:workflow.control 0 604800
+before rejectfixed:workflows-finish 0 604799
+before rejectfixed:scheduler 0 604799
+before rejectfixed:workflows 0 604799
+before rejectfixed:agent.control.031a85f6-5d80-4031-afef-aa063aae4736 0 86400
+before rejectfixed:agent.stream.031a85f6-5d80-4031-afef-aa063aae4736 7 86400
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114562002003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114562144000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.031a85f6-5d80-4031-afef-aa063aae4736:counter',
+    n: 1798114562229006
+  }
+]
+CLEAR outer agent.stream.031a85f6-5d80-4031-afef-aa063aae4736 1798114566293
+DBERR pubsub:agent.stream.031a85f6-5d80-4031-afef-aa063aae4736:counter attempt to write a readonly database
+CLEAR inner agent.stream.031a85f6-5d80-4031-afef-aa063aae4736 1798114566295
+CLEAR outer agent.control.031a85f6-5d80-4031-afef-aa063aae4736 1798114566295
+DBERR pubsub:agent.control.031a85f6-5d80-4031-afef-aa063aae4736:counter attempt to write a readonly database
+CLEAR inner agent.control.031a85f6-5d80-4031-afef-aa063aae4736 1798114566295
+CLEAR outer agent.control.031a85f6-5d80-4031-afef-aa063aae4736.ack 1798114566295
+DBERR pubsub:agent.control.031a85f6-5d80-4031-afef-aa063aae4736.ack:counter attempt to write a readonly database
+CLEAR inner agent.control.031a85f6-5d80-4031-afef-aa063aae4736.ack 1798114566295
+LOG clear
+LOG clear
+LOG clear
+short rejectfixed:scheduler 0 604794
+short rejectfixed:workflow.control 0 604794
+short rejectfixed:workflows-finish 0 604794
+short rejectfixed:workflows 0 604794
+CLEAR outer workflow.events.v2.2c65c2e0-4ca8-4632-ab29-329841331de3 1798114592150
+DBERR pubsub:workflow.events.v2.2c65c2e0-4ca8-4632-ab29-329841331de3:counter attempt to write a readonly database
+CLEAR inner workflow.events.v2.2c65c2e0-4ca8-4632-ab29-329841331de3 1798114592151
+LOG clear
+after rejectfixed:scheduler 0 604767
+after rejectfixed:workflow.control 0 604767
+after rejectfixed:workflows-finish 0 604767
+after rejectfixed:workflows 0 604767

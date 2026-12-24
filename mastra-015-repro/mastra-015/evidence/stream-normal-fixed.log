@@ -1,0 +1,34 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 8f9173e4-40c7-4dbc-b0a3-533976ec37da
+PUBLISH workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da true
+PUBLISH workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da true
+PUBLISH workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da true
+PUBLISH workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da true
+PUBLISH workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da true
+workflow success { n: 2 } 1798114579387
+agent 5e808a5f-0a09-4796-8380-73a452bced04 OK 1798114579543
+before normalfixed:workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da 0 604800
+before normalfixed:workflow.control 0 604800
+before normalfixed:workflows 0 604800
+before normalfixed:scheduler 0 604800
+before normalfixed:agent.stream.5e808a5f-0a09-4796-8380-73a452bced04 7 86400
+before normalfixed:agent.control.5e808a5f-0a09-4796-8380-73a452bced04 0 86400
+before normalfixed:workflows-finish 0 604800
+keys []
+CLEAR outer agent.stream.5e808a5f-0a09-4796-8380-73a452bced04 1798114583210
+CLEAR inner agent.stream.5e808a5f-0a09-4796-8380-73a452bced04 1798114583212
+CLEAR outer agent.control.5e808a5f-0a09-4796-8380-73a452bced04 1798114583212
+CLEAR inner agent.control.5e808a5f-0a09-4796-8380-73a452bced04 1798114583212
+CLEAR outer agent.control.5e808a5f-0a09-4796-8380-73a452bced04.ack 1798114583212
+CLEAR inner agent.control.5e808a5f-0a09-4796-8380-73a452bced04.ack 1798114583212
+short normalfixed:workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da 0 604795
+short normalfixed:workflow.control 0 604795
+short normalfixed:workflows 0 604795
+short normalfixed:scheduler 0 604795
+short normalfixed:workflows-finish 0 604795
+CLEAR outer workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da 1798114609383
+CLEAR inner workflow.events.v2.8f9173e4-40c7-4dbc-b0a3-533976ec37da 1798114609384
+after normalfixed:workflow.control 0 604767
+after normalfixed:workflows 0 604767
+after normalfixed:scheduler 0 604767
+after normalfixed:workflows-finish 0 604767

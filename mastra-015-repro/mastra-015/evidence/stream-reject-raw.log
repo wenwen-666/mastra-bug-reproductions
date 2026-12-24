@@ -1,0 +1,55 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 019d2f02-3ad2-4e54-b4f2-2dae4b9ba796
+PUBLISH workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 true
+PUBLISH workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 true
+PUBLISH workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 true
+PUBLISH workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 true
+PUBLISH workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 true
+workflow success { n: 2 } 1798114578186
+agent c35d7b33-6cf6-4aa8-858e-583ca8ff705c OK 1798114578474
+before rejectraw:scheduler 0 604799
+before rejectraw:workflows 0 604800
+before rejectraw:agent.stream.c35d7b33-6cf6-4aa8-858e-583ca8ff705c 7 86400
+before rejectraw:workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 0 604799
+before rejectraw:workflows-finish 0 604800
+before rejectraw:workflow.control 0 604799
+before rejectraw:agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c 0 86400
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114577933003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114578079000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.c35d7b33-6cf6-4aa8-858e-583ca8ff705c:counter',
+    n: 1798114578291006
+  }
+]
+CLEAR outer agent.stream.c35d7b33-6cf6-4aa8-858e-583ca8ff705c 1798114582048
+DBERR pubsub:agent.stream.c35d7b33-6cf6-4aa8-858e-583ca8ff705c:counter attempt to write a readonly database
+CLEAR inner agent.stream.c35d7b33-6cf6-4aa8-858e-583ca8ff705c 1798114582057
+CLEAR outer agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c 1798114582058
+DBERR pubsub:agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c:counter attempt to write a readonly database
+CLEAR inner agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c 1798114582058
+CLEAR outer agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c.ack 1798114582058
+DBERR pubsub:agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c.ack:counter attempt to write a readonly database
+CLEAR inner agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c.ack 1798114582058
+LOG [CachingPubSub] Failed to clear topic agent.stream.c35d7b33-6cf6-4aa8-858e-583ca8ff705c
+LOG [CachingPubSub] Failed to clear topic agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c
+LOG [CachingPubSub] Failed to clear topic agent.control.c35d7b33-6cf6-4aa8-858e-583ca8ff705c.ack
+short rejectraw:scheduler 0 604794
+short rejectraw:workflows-finish 0 604795
+short rejectraw:workflows 0 604795
+short rejectraw:workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 0 604794
+short rejectraw:workflow.control 0 604795
+CLEAR outer workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 1798114608083
+DBERR pubsub:workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796:counter attempt to write a readonly database
+CLEAR inner workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796 1798114608085
+LOG [CachingPubSub] Failed to clear topic workflow.events.v2.019d2f02-3ad2-4e54-b4f2-2dae4b9ba796
+after rejectraw:scheduler 0 604767
+after rejectraw:workflows-finish 0 604767
+after rejectraw:workflows 0 604767
+after rejectraw:workflow.control 0 604767

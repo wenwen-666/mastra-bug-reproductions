@@ -1,0 +1,48 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 094127a6-74e0-49ca-a803-eca87f20e89b
+workflow success { n: 2 } 1798114562228
+agent 702b845e-f7b6-44f9-8d32-e503b5ddec39 OK 1798114562614
+before syncraw:workflows-finish 0 604800
+before syncraw:workflows 0 604800
+before syncraw:workflow.control 0 604799
+before syncraw:scheduler 0 604799
+before syncraw:agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39 7 86400
+before syncraw:agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39 0 86400
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114562105003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114562219000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39:counter',
+    n: 1798114562325006
+  }
+]
+CLEAR outer agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39 1798114566211
+DBERR pubsub:agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39
+CLEAR outer agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39 1798114566212
+DBERR pubsub:agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39
+CLEAR outer agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39.ack 1798114566212
+DBERR pubsub:agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39.ack:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39.ack
+short syncraw:scheduler 0 604794
+short syncraw:agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39 7 86395
+short syncraw:workflow.control 0 604795
+short syncraw:workflows-finish 0 604795
+short syncraw:workflows 0 604795
+short syncraw:agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39 0 86395
+CLEAR outer workflow.events.v2.094127a6-74e0-49ca-a803-eca87f20e89b 1798114592224
+DBERR pubsub:workflow.events.v2.094127a6-74e0-49ca-a803-eca87f20e89b:counter attempt to write a readonly database
+LOG [CachingPubSub] Failed to clear topic workflow.events.v2.094127a6-74e0-49ca-a803-eca87f20e89b
+after syncraw:scheduler 0 604767
+after syncraw:agent.stream.702b845e-f7b6-44f9-8d32-e503b5ddec39 7 86368
+after syncraw:workflow.control 0 604767
+after syncraw:workflows-finish 0 604767
+after syncraw:workflows 0 604767
+after syncraw:agent.control.702b845e-f7b6-44f9-8d32-e503b5ddec39 0 86367

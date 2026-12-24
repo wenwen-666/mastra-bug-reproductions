@@ -1,0 +1,48 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 11c8ea5c-4d71-4ecb-85f6-f0a7244ae9de
+workflow success { n: 2 } 1798114562073
+agent 3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 OK 1798114562297
+before rejectraw:scheduler 0 604799
+before rejectraw:workflows 0 604800
+before rejectraw:workflow.control 0 604799
+before rejectraw:agent.stream.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 7 86400
+before rejectraw:agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 0 86400
+before rejectraw:workflows-finish 0 604800
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114561898003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114562065000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95:counter',
+    n: 1798114562163006
+  }
+]
+CLEAR outer agent.stream.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 1798114566035
+DBERR pubsub:agent.stream.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95:counter attempt to write a readonly database
+CLEAR inner agent.stream.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 1798114566037
+CLEAR outer agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 1798114566037
+DBERR pubsub:agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95:counter attempt to write a readonly database
+CLEAR inner agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95 1798114566037
+CLEAR outer agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95.ack 1798114566037
+DBERR pubsub:agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95.ack:counter attempt to write a readonly database
+CLEAR inner agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95.ack 1798114566037
+LOG [CachingPubSub] Failed to clear topic agent.stream.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95
+LOG [CachingPubSub] Failed to clear topic agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95
+LOG [CachingPubSub] Failed to clear topic agent.control.3ca9acf1-a25f-47e1-a266-33ffb6cfcd95.ack
+short rejectraw:scheduler 0 604794
+short rejectraw:workflows 0 604795
+short rejectraw:workflow.control 0 604795
+short rejectraw:workflows-finish 0 604795
+CLEAR outer workflow.events.v2.11c8ea5c-4d71-4ecb-85f6-f0a7244ae9de 1798114592072
+DBERR pubsub:workflow.events.v2.11c8ea5c-4d71-4ecb-85f6-f0a7244ae9de:counter attempt to write a readonly database
+CLEAR inner workflow.events.v2.11c8ea5c-4d71-4ecb-85f6-f0a7244ae9de 1798114592073
+LOG [CachingPubSub] Failed to clear topic workflow.events.v2.11c8ea5c-4d71-4ecb-85f6-f0a7244ae9de
+after rejectraw:scheduler 0 604767
+after rejectraw:workflows 0 604767
+after rejectraw:workflow.control 0 604767
+after rejectraw:workflows-finish 0 604767

@@ -1,0 +1,27 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN 7b2e46c9-36f8-4624-9858-175ff833d39c
+workflow success { n: 2 } 1798114561985
+agent 953df426-ca68-4f60-8788-8bf6146c47fa OK 1798114562158
+before normalraw:agent.stream.953df426-ca68-4f60-8788-8bf6146c47fa 3 86400
+before normalraw:workflows 0 604800
+before normalraw:workflow.control 0 604800
+before normalraw:workflows-finish 0 604800
+before normalraw:agent.control.953df426-ca68-4f60-8788-8bf6146c47fa 0 86400
+before normalraw:scheduler 0 604800
+keys []
+CLEAR outer agent.stream.953df426-ca68-4f60-8788-8bf6146c47fa 1798114565678
+CLEAR inner agent.stream.953df426-ca68-4f60-8788-8bf6146c47fa 1798114565679
+CLEAR outer agent.control.953df426-ca68-4f60-8788-8bf6146c47fa 1798114565681
+CLEAR inner agent.control.953df426-ca68-4f60-8788-8bf6146c47fa 1798114565681
+CLEAR outer agent.control.953df426-ca68-4f60-8788-8bf6146c47fa.ack 1798114565681
+CLEAR inner agent.control.953df426-ca68-4f60-8788-8bf6146c47fa.ack 1798114565681
+short normalraw:scheduler 0 604795
+short normalraw:workflows 0 604795
+short normalraw:workflow.control 0 604795
+short normalraw:workflows-finish 0 604795
+CLEAR outer workflow.events.v2.7b2e46c9-36f8-4624-9858-175ff833d39c 1798114591985
+CLEAR inner workflow.events.v2.7b2e46c9-36f8-4624-9858-175ff833d39c 1798114591986
+after normalraw:scheduler 0 604767
+after normalraw:workflows 0 604767
+after normalraw:workflow.control 0 604767
+after normalraw:workflows-finish 0 604767

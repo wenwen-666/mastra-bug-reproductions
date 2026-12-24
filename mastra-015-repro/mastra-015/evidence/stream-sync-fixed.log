@@ -1,0 +1,55 @@
+[STORAGE] LibSQLDB: Migration completed for mastra_ai_spans
+RUN ec897dbb-e87b-4e25-8eb1-22137a7708ca
+PUBLISH workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca true
+PUBLISH workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca true
+PUBLISH workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca true
+PUBLISH workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca true
+PUBLISH workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca true
+workflow success { n: 2 } 1798114577916
+agent 57ec1167-eda1-4eb3-a20e-013acac3696d OK 1798114578276
+before syncfixed:workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca 0 604799
+before syncfixed:scheduler 0 604799
+before syncfixed:workflow.control 0 604799
+before syncfixed:workflows-finish 0 604799
+before syncfixed:agent.stream.57ec1167-eda1-4eb3-a20e-013acac3696d 7 86400
+before syncfixed:agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d 0 86400
+before syncfixed:workflows 0 604799
+keys [
+  [Object: null prototype] {
+    k: 'pubsub:workflows:counter',
+    n: 1798114577788003
+  },
+  [Object: null prototype] {
+    k: 'pubsub:workflows-finish:counter',
+    n: 1798114577894000
+  },
+  [Object: null prototype] {
+    k: 'pubsub:agent.stream.57ec1167-eda1-4eb3-a20e-013acac3696d:counter',
+    n: 1798114578018006
+  }
+]
+CLEAR outer agent.stream.57ec1167-eda1-4eb3-a20e-013acac3696d 1798114581952
+DBERR pubsub:agent.stream.57ec1167-eda1-4eb3-a20e-013acac3696d:counter attempt to write a readonly database
+CLEAR inner agent.stream.57ec1167-eda1-4eb3-a20e-013acac3696d 1798114581955
+CLEAR outer agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d 1798114581955
+DBERR pubsub:agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d:counter attempt to write a readonly database
+CLEAR inner agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d 1798114581956
+CLEAR outer agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d.ack 1798114581956
+DBERR pubsub:agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d.ack:counter attempt to write a readonly database
+CLEAR inner agent.control.57ec1167-eda1-4eb3-a20e-013acac3696d.ack 1798114581956
+LOG clear
+LOG clear
+LOG clear
+short syncfixed:scheduler 0 604794
+short syncfixed:workflow.control 0 604794
+short syncfixed:workflows 0 604795
+short syncfixed:workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca 0 604794
+short syncfixed:workflows-finish 0 604795
+CLEAR outer workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca 1798114607896
+DBERR pubsub:workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca:counter attempt to write a readonly database
+CLEAR inner workflow.events.v2.ec897dbb-e87b-4e25-8eb1-22137a7708ca 1798114607898
+LOG clear
+after syncfixed:scheduler 0 604767
+after syncfixed:workflow.control 0 604767
+after syncfixed:workflows 0 604767
+after syncfixed:workflows-finish 0 604767
