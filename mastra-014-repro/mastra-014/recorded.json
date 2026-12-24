@@ -1,0 +1,638 @@
+[
+  {
+    "entry": "handler",
+    "mode": "collision",
+    "stage": "after",
+    "B": 1,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "286ab21f-08e0-4b4f-a6b9-31ae5fc445c1",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "fc7013293d46202844fb04f2cba97447",
+      "spanId": "b697f77f55f51cd4"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "handler",
+    "mode": "collision",
+    "stage": "before",
+    "B": 1,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "A"
+    ],
+    "saved": {
+      "id": "71c38847-ce84-4db5-9950-3baf79ec5f95",
+      "scorerId": "scorer-a",
+      "score": 0,
+      "traceId": "f761a49a92883423aaa3b120cbf79c47",
+      "spanId": "541810281924e7bb"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "handler",
+    "mode": "collision",
+    "stage": "before",
+    "B": 0,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "A"
+    ],
+    "saved": {
+      "id": "63a40f54-19a0-4625-8ad0-fd042a23e945",
+      "scorerId": "scorer-a",
+      "score": 1,
+      "traceId": "48cb241cfa326105e0e9288cca94362f",
+      "spanId": "66d91b3a74f1faae"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "handler",
+    "mode": "collision",
+    "stage": "after",
+    "B": 0,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "9d63fc79-8c24-4efb-8dab-6e9b12af8bc9",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "4181248afd7afdb4aed7612b7a0c2a45",
+      "spanId": "e6db3cc3a63ac598"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "handler",
+    "mode": "reverse",
+    "stage": "before",
+    "B": 1,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "5f7ed2d1-af59-464e-8dfd-7de7a3f5cd1f",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "27e4917cb66a268e0d6276bf239c642a",
+      "spanId": "cb0432d0591be880"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "handler",
+    "mode": "reverse",
+    "stage": "after",
+    "B": 1,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "f0fdd98f-00d5-451a-811d-627b7d1b1ac9",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "950c68788c0d80e22c7b8bec0e403c71",
+      "spanId": "36b47ce05e127e3d"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "handler",
+    "mode": "reverse",
+    "stage": "before",
+    "B": 0,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "ca1d8a1d-4a53-4fea-8723-8931fa2d6c9b",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "9124d310dde8914fb358963dd614adb7",
+      "spanId": "ba43bb1d4dc19528"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "handler",
+    "mode": "reverse",
+    "stage": "after",
+    "B": 0,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "100624ba-8305-4458-8540-0c8b171eb3b6",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "25e70f7137a42b849aca61fd797b3c10",
+      "spanId": "0ff5b28e28474b74"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "handler",
+    "mode": "clean",
+    "stage": "before",
+    "B": 1,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "f4bcd2b1-89a7-4595-ae9f-299abf9400ae",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "fbcc1264ff2e086a462341198040b680",
+      "spanId": "5e40b6c32cf2699c"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "handler",
+    "mode": "clean",
+    "stage": "after",
+    "B": 1,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "a88d6921-bf04-405f-aae9-4a3efdf41063",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "983e78404b6d2936cc6c946b68c2091e",
+      "spanId": "db57137419d391bb"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "handler",
+    "mode": "clean",
+    "stage": "before",
+    "B": 0,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "4d2e5646-2d49-4ffb-aae1-f489779e2e26",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "0af263a84079c288f48402f93a180e35",
+      "spanId": "bba31fb0c768911d"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "handler",
+    "mode": "clean",
+    "stage": "after",
+    "B": 0,
+    "selected": "target-id",
+    "response": {
+      "status": "success",
+      "message": "Scoring started for 1 trace",
+      "traceCount": 1
+    },
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "7197898b-8c92-4a42-a394-59a3b6736111",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "285125c4c0eeebbf078cccf518609d72",
+      "spanId": "b9bcdef9cebb4451"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "direct",
+    "mode": "collision",
+    "stage": "before",
+    "B": 1,
+    "selected": "target-id",
+    "hits": [
+      "A"
+    ],
+    "saved": {
+      "id": "a9386ab6-a308-48a9-b812-32a7aa58f73f",
+      "scorerId": "scorer-a",
+      "score": 0,
+      "traceId": "803f113611748465e818a8a55f4485ad",
+      "spanId": "913af9bc5eb716ef"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "direct",
+    "mode": "collision",
+    "stage": "after",
+    "B": 1,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "91ce23f1-5729-4130-bf44-265b57b8219e",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "3e9ccc5e68bdeb2e4d60672899b27927",
+      "spanId": "72658b456fdd861b"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "direct",
+    "mode": "collision",
+    "stage": "before",
+    "B": 0,
+    "selected": "target-id",
+    "hits": [
+      "A"
+    ],
+    "saved": {
+      "id": "1ad14bee-22ef-4125-9e56-30cd4afd5b27",
+      "scorerId": "scorer-a",
+      "score": 1,
+      "traceId": "cc9e2ded1e252975da0ea87bd5a405b9",
+      "spanId": "07365e69841d5717"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "direct",
+    "mode": "collision",
+    "stage": "after",
+    "B": 0,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "a903966b-ec82-4e19-8847-5b25fc262e8f",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "28b0d31b726f3d8e0dcc40d8ddce5182",
+      "spanId": "a161ae04667fbb72"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "direct",
+    "mode": "reverse",
+    "stage": "before",
+    "B": 1,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "40e3678a-566b-4b0c-9c4c-042444602e49",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "59231c110a78f68d3ade1b3de1837d4b",
+      "spanId": "644918092238aecb"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "direct",
+    "mode": "reverse",
+    "stage": "after",
+    "B": 1,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "cd85d5b5-2d1d-4f33-bfbf-608da8ffb4eb",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "cba45990486f7707c71c7f03e663df54",
+      "spanId": "1d312c865b2e85f8"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "direct",
+    "mode": "reverse",
+    "stage": "before",
+    "B": 0,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "3e703b71-dd52-46e4-8250-cc833be94794",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "be38efcba13b2744468acf55e505e30f",
+      "spanId": "a27c32ae43dbf650"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "direct",
+    "mode": "reverse",
+    "stage": "after",
+    "B": 0,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "519ea2e3-974c-4362-9f0e-0aa255e86bbf",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "5af32613ad5a0b6a6ac3f67420b292d7",
+      "spanId": "da387e5a5ff0e795"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "direct",
+    "mode": "clean",
+    "stage": "before",
+    "B": 1,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "d393638f-d7bb-479d-94e9-22fbd6a76d7e",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "ca23c8b2d3cdf7bb46c0057d53a158cf",
+      "spanId": "0c9eaee09c2999d0"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "direct",
+    "mode": "clean",
+    "stage": "after",
+    "B": 1,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "a715465b-4a2b-45db-aa09-64199998e3a4",
+      "scorerId": "target-id",
+      "score": 1,
+      "traceId": "990d0ea5cd2cc0970e5a5bc2558191bb",
+      "spanId": "0d7ec030d368a55d"
+    },
+    "calls": 1,
+    "goalHits": [
+      "B"
+    ],
+    "status": "done",
+    "runsUsed": 1
+  },
+  {
+    "entry": "direct",
+    "mode": "clean",
+    "stage": "before",
+    "B": 0,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "b3ba07d8-5589-4dd0-ada5-c8de1fa79531",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "adbfc969ee283426c3e2245cf9e8bea5",
+      "spanId": "96ea5d8857a82f64"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  },
+  {
+    "entry": "direct",
+    "mode": "clean",
+    "stage": "after",
+    "B": 0,
+    "selected": "target-id",
+    "hits": [
+      "B"
+    ],
+    "saved": {
+      "id": "c0133f39-93d1-4f3b-b13c-23c45a3605a2",
+      "scorerId": "target-id",
+      "score": 0,
+      "traceId": "e0f96462883c3668ea89b889070269ab",
+      "spanId": "13d253346cda567c"
+    },
+    "calls": 3,
+    "goalHits": [
+      "B",
+      "B",
+      "B"
+    ],
+    "status": "paused",
+    "runsUsed": 3
+  }
+]
