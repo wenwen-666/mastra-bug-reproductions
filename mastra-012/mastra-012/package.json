@@ -1,0 +1,8 @@
+{
+  "name": "mastra-run-scope-lifecycle",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"test": "node --test scope.test.mjs"},
+  "dependencies": {"@mastra/core":"1.91.0","zod":"4.6.7"}
+}
