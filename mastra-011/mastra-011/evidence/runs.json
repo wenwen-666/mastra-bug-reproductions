@@ -1,0 +1,3149 @@
+[
+  {
+    "core": "1.91.0",
+    "tag": "raw",
+    "c": "clash",
+    "events": [
+      [
+        "generate",
+        "first",
+        ""
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "ede677b7-cd13-43e8-beaa-af2484b3ba64",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "2934bb5e-2e9c-43e5-a5cf-a1e6dbd1d4fa",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565189,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565189,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "raw",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565044}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "67629f4a-84ea-4075-98c2-63269b9ba163",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "2c19fe36-31a8-428e-89cf-797e24969217",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565008,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565006,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "raw",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565217}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "29c2e8b8-2e7e-4cd5-876f-f7985eb29e36",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "dcba6dd8-ec06-4115-bff0-9ca040835c2e",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565213,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565212,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "raw",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "first",
+        "STATIC"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565234}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "7a3633e7-caae-4733-8862-37755b7b223a",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "f68cb6b6-a53d-461f-be59-72bd1126b4d9",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565232,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565231,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "raw",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565253}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "597884dd-bb62-444b-bcb6-b712736bb1fa",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "eba682fd-c6b5-4328-b877-61c3394788ab",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565250,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565250,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "raw",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "generate",
+        "first",
+        ""
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565282}}}]}]"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "798c7c06-3011-4880-ac1b-d3c72fb2810e",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "3e4b9327-89d1-4e21-82b5-93072339c3b3",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565277,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "d823507f-c574-4c70-beb7-428686dc2415",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "b4c283fc-d942-4372-822b-73ee1b6a7ea3",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565280,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105565276,
+        1798105570000
+      ],
+      [
+        "fsa_support__beta",
+        1798105565277,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "lookup",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570034}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "54666d06-2f16-4b3c-8dfb-7a65a73dab33",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "14f3c905-d9a0-4e14-90cb-a593eb6cc7bc",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570009,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570007,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "lookup",
+    "c": "clash",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570137}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "52e50653-143a-4c44-8eae-a3c5a20e46b1",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "7a22e055-1898-4077-9a3c-70e399201b92",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570135,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570134,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "lookup",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570154}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "720d046a-ec3e-44c5-be48-abef490cea4f",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "efb6057e-c359-45be-94b0-ff660a270c6b",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570152,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570151,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "lookup",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "first",
+        "STATIC"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570173}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "10309fc6-a482-4730-a2fa-72e249416cd4",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "0e49e322-0bc5-4677-bea5-f4e6605d0b27",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570171,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570171,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "lookup",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570193}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "2d466413-1a97-4950-a56b-d4c83b59cc37",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "6a8ea6a8-cc83-4435-b098-32140bc6628a",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570190,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570189,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "lookup",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570216}}}]}]"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570217}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "101b4c0b-a672-4f66-8321-16b06d07178b",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "c916c717-e7ca-40c9-ad13-053e86bcfced",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570211,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "f5651c41-0ab7-41c7-8ff8-143c8db0e15b",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "2c78b981-9431-40e5-8303-9b08165219c3",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570213,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105570210,
+        1798105575000
+      ],
+      [
+        "fsa_support__beta",
+        1798105570211,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "both",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "second",
+        "STATIC"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575469}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "4b50fe94-a3d3-4755-94ae-737a13be683e",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "04ff0478-a0ae-482c-a2bd-2117f63ca7b7",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575466,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575464,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "both",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575496}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "bb4cd327-5a1a-4a74-a0be-7f1b724a7894",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "40072c8a-b91f-4d89-a87d-30018696b517",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575493,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575492,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "both",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575118}}}]}]"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575127}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "8a6bf4fb-4fbb-454e-a9f7-3fc76bbee3ed",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "0e596720-d16e-454d-9f28-89ffddf14f52",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575011,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "3679a116-0ee0-4d66-9611-9bad279ba76b",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "48344e8a-854f-481f-932d-0eab47600505",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575023,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105575006,
+        1798105580000
+      ],
+      [
+        "fsa_support__beta",
+        1798105575015,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "both",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575353}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "6b030453-d64d-4ea7-8aa5-2876d09f0f88",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "aa31a897-002d-46c2-9b1a-5ff8487cdb93",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575350,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575349,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "both",
+    "c": "clash",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575393}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "b0712eed-eeff-4ee2-a1ba-f2a0173394c9",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "122af4a4-47c9-42e2-b323-42ee46be7e64",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575389,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575388,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.91.0",
+    "tag": "both",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575431}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "44e7cf75-9c9b-46d0-b1bd-8753d6c60c0d",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "7cf1eea0-5e85-4ad1-bc4b-223620b6ef88",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575427,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575425,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "raw",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570199}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "be65a38d-f1fa-41e4-a9e6-86dee47c6e28",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "abf1966a-e447-43e7-bb63-dbf6a96ed32b",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570196,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570196,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "raw",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "first",
+        "STATIC"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570219}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "a8724e69-b5f8-4ab4-8f85-b2e579617a85",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "4daa1cab-219b-4dd4-8907-c62b3c4e09c7",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570217,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570217,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "raw",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "generate",
+        "first",
+        ""
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570255}}}]}]"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "d2248d87-4a3f-4d7e-bf2b-9dea5aea736d",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "dea3e8c5-eaa0-444a-a7ee-5acc5e44a331",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570252,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "ec001b64-3dd0-424f-b3b0-db51a649c989",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "3c824462-6882-4905-8fff-400b67643aec",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570253,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105570251,
+        1798105575000
+      ],
+      [
+        "fsa_support__beta",
+        1798105570252,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "raw",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570041}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "2999a70c-9b41-4fd5-ba84-03df22eef21b",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "3eaa1705-a75a-4b02-8de1-7df428880f2d",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570013,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570010,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "raw",
+    "c": "clash",
+    "events": [
+      [
+        "generate",
+        "first",
+        ""
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "2f47f061-4f58-4c99-97d4-b5f48b1a101c",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "3dcee1e0-70cf-41f1-8f5b-0e19d21d200d",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570175,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570174,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "raw",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570237}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "ba616126-a8e8-4d8e-a8ef-8e2cfb1b404b",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "7751bf43-e569-4267-b372-8fb69648ccc6",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570234,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570233,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "lookup",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575034}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "dcd37c87-7d24-4f2c-987d-0314639458a1",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "1b9643bd-b1bb-4677-beaa-fd2d5a6e00a0",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575007,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575005,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "lookup",
+    "c": "clash",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575156}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "f50c4ff6-f13a-47b5-8747-212071392cc1",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "e3b6c84f-3d3f-4e2d-b857-f6c482fb9ab2",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575154,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575154,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "lookup",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575248}}}]}]"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575249}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "baf3c467-0812-4d61-a05a-677436b5efcc",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "f0df41e1-07ba-436c-98f5-f6d114f07b9e",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575244,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "0c887e70-9122-4d71-ada4-1edb3e9afcee",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "ba2b4fdf-1ef0-46f4-880f-7a9e340ba993",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575245,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105575243,
+        1798105580000
+      ],
+      [
+        "fsa_support__beta",
+        1798105575245,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "lookup",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575177}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "cb921fc0-6eed-4f9f-8b5e-27e61919be58",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "d78d4ec9-4009-4615-8119-0cb5a4c07268",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575175,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575175,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "lookup",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "first",
+        "STATIC"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575203}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "a16ba8bf-f30e-4279-96f2-b33431d65a9c",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "2702ef2b-8237-4aa7-95ad-86d1f1dfe5bd",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575200,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575199,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "lookup",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575229}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "fee7a1dd-b532-45bb-99dc-317c7ac72ee0",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "b3759480-0138-48ec-8c5e-04504b918d02",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575227,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575227,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "both",
+    "c": "clash",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580350}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "ba133db2-83c2-46b1-a1a9-58e953849623",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "9f88d47c-dd0a-4adc-b705-45e68e9d7b7e",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580346,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105580345,
+        1798105585000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "both",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580490}}}]}]"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580490}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "e9c78109-cdd3-4643-b4c8-a2cf7beb728b",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "ab9f0254-b98a-4e17-b511-7eb3d67946cc",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580480,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "7e01a067-5dab-4691-90f2-ecb2d21f8331",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "916b5f30-dea4-4aa7-86df-783fc9f4f94d",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580482,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105580479,
+        1798105585000
+      ],
+      [
+        "fsa_support__beta",
+        1798105580480,
+        1798105585000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "both",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580164}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "0335ef8c-be80-41d0-9d61-bebc53bbd563",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "ba83d4be-5538-456c-b824-1ed90030c6bf",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580123,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105580108,
+        1798105585000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "both",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580385}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "b6294834-5de6-4e43-be42-2987d94d44fa",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "7a46cab5-024c-4bd1-939a-4a8ac9569955",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580381,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105580380,
+        1798105585000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "both",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "second",
+        "STATIC"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580419}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "cceeb41f-acce-4e43-957f-ec6750c8ef70",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "dbdf64fa-00f6-4117-8952-27ac0ab2b21e",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580417,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105580413,
+        1798105585000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.2",
+    "tag": "both",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105580445}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "575495db-a22e-43a0-9860-1ff1f37e012c",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "059775a1-19bf-4d87-82ef-0d06b81a8277",
+        "scheduled_fire_at": 1798105580000,
+        "actual_fire_at": 1798105580440,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105580438,
+        1798105585000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "raw",
+    "c": "clash",
+    "events": [
+      [
+        "generate",
+        "first",
+        ""
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "df654e99-7839-41eb-90ee-c4adef51461b",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "d1793cf9-33b2-4c45-9c92-f87ecae06da9",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565140,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565139,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "raw",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565030}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "e2752c35-351d-484d-a9c4-06235d9e8b5a",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "449a0708-1ba4-4eb2-9607-144dab3208aa",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565004,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565002,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "raw",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565168}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "2b0ad6af-b742-48fe-be77-4c800daf8303",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "0e9b148e-81af-41fc-a96b-75d6008acdc9",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565166,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565165,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "raw",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "first",
+        "STATIC"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565186}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "26ae053e-cb32-4916-aeab-265151a155fe",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "c9436600-9375-4320-9af4-9539f0e6a45e",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565184,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565183,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "raw",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565212}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "1e951a4c-6eab-4582-8fe4-0b7cbeb91147",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "35ba1b26-f70c-4e97-8a6b-371fd3c78372",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565210,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105565209,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "raw",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "generate",
+        "first",
+        ""
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105565236}}}]}]"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "4723e9d8-76cc-49ee-97d5-ff734afe4bb9",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "23f11afe-2156-4399-b99e-04abbfd11188",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565233,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "6a9809d0-c96f-414d-8686-5836bbedcb64",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "e17f8fb4-96ea-4a3f-950b-7cec01c2ca09",
+        "scheduled_fire_at": 1798105565000,
+        "actual_fire_at": 1798105565234,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105565232,
+        1798105570000
+      ],
+      [
+        "fsa_support__beta",
+        1798105565233,
+        1798105570000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "lookup",
+    "c": "clash",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570161}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "8840e826-93bb-41ed-82ea-38a55667449a",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "64359422-515b-4418-9edc-b99f743e5c12",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570159,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570159,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "lookup",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570236}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "6ce6eacd-64e4-47fd-88f2-cc8a9bac8b93",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "63561c67-ea04-4580-989b-ca6f04abee3d",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570234,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570233,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "lookup",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570041}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "5409d893-d8f0-4131-8944-45c4c1b73a77",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "7636af78-92d1-4d37-8345-2c4333b9cd08",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570009,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570007,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "lookup",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570188}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "8c49852f-f904-407a-a104-eb1752219a12",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "ffd1eb43-c2dd-4cea-813d-4748bc013fda",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570186,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570185,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "lookup",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "first",
+        "STATIC"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570212}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "335c51b9-ae7a-4d0e-a8b7-f77f3601543c",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "dd5f8143-c166-4a6a-8551-3b6249ad2fb8",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570210,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105570210,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "lookup",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570261}}}]}]"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105570262}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "4a80e5a0-f882-4a77-b30a-06d236f5bef3",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "2ae9584d-91f8-4a03-8f1d-5c8c88653370",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570256,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "81e3c6e8-8e98-4fc3-9a43-226c2cfcd386",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "5e73d9f2-8a76-4689-a0fd-9725a2021d6d",
+        "scheduled_fire_at": 1798105570000,
+        "actual_fire_at": 1798105570257,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105570255,
+        1798105575000
+      ],
+      [
+        "fsa_support__beta",
+        1798105570256,
+        1798105575000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "both",
+    "c": "static",
+    "events": [
+      [
+        "generate",
+        "second",
+        "STATIC"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"STATIC\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575431}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "d6e49308-ccc3-41d1-95bc-8f2532e63968",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "79c5ca6c-3a9f-4134-9896-d6b1cf0d1568",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575421,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575420,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "both",
+    "c": "unique",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575115}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "5942073f-4c21-489a-b164-860a091a7ec5",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "3842e921-1d8c-46fe-a756-233023203979",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575014,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575011,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "both",
+    "c": "clash",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575349}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "47501433-969f-47c4-bf3d-08cca2a20018",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "de01e26b-83de-4c52-af3c-4c1c9209cebc",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575345,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575344,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "both",
+    "c": "reverse",
+    "events": [
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575384}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "02befcbc-dce6-421e-865a-67c8ab99f630",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "861e848f-5126-490b-b225-b9ae5432a46a",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575381,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575381,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "both",
+    "c": "dup",
+    "events": [
+      [
+        "handler",
+        "first",
+        "beta"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575464}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "4996639a-a3d9-46b8-aa1a-38efff2cde2d",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "02d6976f-f41b-4fe0-8ca2-652a075f320e",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575462,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__beta",
+        1798105575461,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  },
+  {
+    "core": "1.92.0-alpha.16",
+    "tag": "both",
+    "c": "split",
+    "events": [
+      [
+        "handler",
+        "first",
+        "alpha"
+      ],
+      [
+        "generate",
+        "first",
+        "RUN alpha"
+      ],
+      [
+        "handler",
+        "second",
+        "beta"
+      ],
+      [
+        "generate",
+        "second",
+        "RUN beta"
+      ],
+      [
+        "model",
+        "first",
+        "[{\"role\":\"system\",\"content\":\"first\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN alpha\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575488}}}]}]"
+      ],
+      [
+        "model",
+        "second",
+        "[{\"role\":\"system\",\"content\":\"second\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"RUN beta\",\"providerOptions\":{\"mastra\":{\"createdAt\":1798105575489}}}]}]"
+      ]
+    ],
+    "triggers": [
+      {
+        "id": "5584ecd2-e549-4833-b800-9a2a062d54f9",
+        "schedule_id": "fsa_support__alpha",
+        "run_id": "1a1ce7f6-a422-49fe-b21f-96ffe0fc3e47",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575484,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      },
+      {
+        "id": "40b54356-d718-4cdd-8a27-da34aa867159",
+        "schedule_id": "fsa_support__beta",
+        "run_id": "cdf963a9-d11f-40eb-9f9b-d5094288d184",
+        "scheduled_fire_at": 1798105575000,
+        "actual_fire_at": 1798105575485,
+        "outcome": "succeeded",
+        "error": null,
+        "trigger_kind": "schedule-fire",
+        "parent_trigger_id": null,
+        "metadata": null,
+        "tenant_id": null,
+        "tenant_key": null
+      }
+    ],
+    "after": [
+      [
+        "fsa_support__alpha",
+        1798105575483,
+        1798105580000
+      ],
+      [
+        "fsa_support__beta",
+        1798105575485,
+        1798105580000
+      ]
+    ],
+    "schedules": [
+      {
+        "id": "fsa_support__alpha",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      },
+      {
+        "id": "fsa_support__beta",
+        "status": "active",
+        "cron": "*/5 * * * * *",
+        "owner_id": "support"
+      }
+    ]
+  }
+]

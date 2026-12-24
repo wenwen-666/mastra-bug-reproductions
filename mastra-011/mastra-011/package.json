@@ -1,0 +1,12 @@
+{
+  "name": "mastra-011",
+  "private": true,
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@mastra/libsql": "1.35.1"
+  },
+  "scripts": {
+    "repro": "node test.mjs raw clash static",
+    "matrix": "bash matrix.sh"
+  }
+}

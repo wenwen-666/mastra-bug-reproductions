@@ -1,0 +1,55 @@
+core,variant,case,handlers,generate calls,models,trigger outcomes
+1.91.0,raw,clash,[],"[[""first"", """"]]","[""first""]",succeeded
+1.91.0,raw,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.91.0,raw,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.91.0,raw,static,[],"[[""first"", ""STATIC""]]","[""first""]",succeeded
+1.91.0,raw,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.91.0,raw,split,"[[""first"", ""alpha""]]","[[""first"", ""RUN alpha""], [""first"", """"]]","[""first"", ""first""]","succeeded,succeeded"
+1.91.0,lookup,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.91.0,lookup,clash,"[[""second"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.91.0,lookup,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.91.0,lookup,static,[],"[[""first"", ""STATIC""]]","[""first""]",succeeded
+1.91.0,lookup,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.91.0,lookup,split,"[[""first"", ""alpha""], [""second"", ""beta""]]","[[""first"", ""RUN alpha""], [""first"", ""RUN beta""]]","[""first"", ""first""]","succeeded,succeeded"
+1.91.0,both,static,[],"[[""second"", ""STATIC""]]","[""second""]",succeeded
+1.91.0,both,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.91.0,both,split,"[[""first"", ""alpha""], [""second"", ""beta""]]","[[""first"", ""RUN alpha""], [""second"", ""RUN beta""]]","[""first"", ""second""]","succeeded,succeeded"
+1.91.0,both,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.91.0,both,clash,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.91.0,both,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,raw,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,raw,static,[],"[[""first"", ""STATIC""]]","[""first""]",succeeded
+1.92.0-alpha.2,raw,split,"[[""first"", ""alpha""]]","[[""first"", ""RUN alpha""], [""first"", """"]]","[""first"", ""first""]","succeeded,succeeded"
+1.92.0-alpha.2,raw,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,raw,clash,[],"[[""first"", """"]]","[""first""]",succeeded
+1.92.0-alpha.2,raw,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.2,lookup,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,lookup,clash,"[[""second"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.2,lookup,split,"[[""first"", ""alpha""], [""second"", ""beta""]]","[[""first"", ""RUN alpha""], [""first"", ""RUN beta""]]","[""first"", ""first""]","succeeded,succeeded"
+1.92.0-alpha.2,lookup,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,lookup,static,[],"[[""first"", ""STATIC""]]","[""first""]",succeeded
+1.92.0-alpha.2,lookup,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.2,both,clash,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,both,split,"[[""first"", ""alpha""], [""second"", ""beta""]]","[[""first"", ""RUN alpha""], [""second"", ""RUN beta""]]","[""first"", ""second""]","succeeded,succeeded"
+1.92.0-alpha.2,both,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,both,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.2,both,static,[],"[[""second"", ""STATIC""]]","[""second""]",succeeded
+1.92.0-alpha.2,both,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.16,raw,clash,[],"[[""first"", """"]]","[""first""]",succeeded
+1.92.0-alpha.16,raw,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,raw,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,raw,static,[],"[[""first"", ""STATIC""]]","[""first""]",succeeded
+1.92.0-alpha.16,raw,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.16,raw,split,"[[""first"", ""alpha""]]","[[""first"", ""RUN alpha""], [""first"", """"]]","[""first"", ""first""]","succeeded,succeeded"
+1.92.0-alpha.16,lookup,clash,"[[""second"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.16,lookup,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.16,lookup,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,lookup,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,lookup,static,[],"[[""first"", ""STATIC""]]","[""first""]",succeeded
+1.92.0-alpha.16,lookup,split,"[[""first"", ""alpha""], [""second"", ""beta""]]","[[""first"", ""RUN alpha""], [""first"", ""RUN beta""]]","[""first"", ""first""]","succeeded,succeeded"
+1.92.0-alpha.16,both,static,[],"[[""second"", ""STATIC""]]","[""second""]",succeeded
+1.92.0-alpha.16,both,unique,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,both,clash,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,both,reverse,"[[""second"", ""beta""]]","[[""second"", ""RUN beta""]]","[""second""]",succeeded
+1.92.0-alpha.16,both,dup,"[[""first"", ""beta""]]","[[""first"", ""RUN beta""]]","[""first""]",succeeded
+1.92.0-alpha.16,both,split,"[[""first"", ""alpha""], [""second"", ""beta""]]","[[""first"", ""RUN alpha""], [""second"", ""RUN beta""]]","[""first"", ""second""]","succeeded,succeeded"
