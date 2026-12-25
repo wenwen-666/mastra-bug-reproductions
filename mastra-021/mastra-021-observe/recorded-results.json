@@ -1,0 +1,1280 @@
+[
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-regular1",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-plain1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-query1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-loader1",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-regular2",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-plain2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-query2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-loader2",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-regular3",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-plain3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-query3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "off",
+    "id": "inner-loader3",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-regular1",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-plain1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-query1",
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": {
+      "name": "inner-query1",
+      "ended": 0,
+      "hasError": 0
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-loader1",
+    "proto": true,
+    "raw": true,
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": {
+      "name": "inner-loader1",
+      "ended": 0,
+      "hasError": 0
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-regular2",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-plain2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-query2",
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": {
+      "name": "inner-query2",
+      "ended": 0,
+      "hasError": 0
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-loader2",
+    "proto": true,
+    "raw": true,
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": {
+      "name": "inner-loader2",
+      "ended": 0,
+      "hasError": 0
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-regular3",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-plain3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-query3",
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": {
+      "name": "inner-query3",
+      "ended": 0,
+      "hasError": 0
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "auto",
+    "id": "inner-loader3",
+    "proto": true,
+    "raw": true,
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": {
+      "name": "inner-loader3",
+      "ended": 0,
+      "hasError": 0
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-regular1",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-plain1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-query1",
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-loader1",
+    "proto": true,
+    "raw": true,
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-regular2",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-plain2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-query2",
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-loader2",
+    "proto": true,
+    "raw": true,
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-regular3",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-plain3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-query3",
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": null
+  },
+  {
+    "variant": "original",
+    "mode": "insert-only",
+    "id": "inner-loader3",
+    "proto": true,
+    "raw": true,
+    "same": false,
+    "err": "Cannot convert object to primitive value",
+    "diagnostic": false,
+    "text": "UNEXPECTED",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started"
+    ],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-regular1",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-plain1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-query1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-loader1",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-regular2",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-plain2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-query2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-loader2",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-regular3",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-plain3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-query3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "off",
+    "id": "inner-loader3",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [],
+    "sqlite": null
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-regular1",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-plain1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-query1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-query1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-loader1",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-loader1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-regular2",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-plain2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-query2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-query2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-loader2",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-loader2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-regular3",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-plain3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-query3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-query3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "auto",
+    "id": "inner-loader3",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-loader3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-regular1",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-plain1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-query1",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-query1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-loader1",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-loader1",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-regular2",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-plain2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-query2",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-query2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-loader2",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-loader2",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-regular3",
+    "same": true,
+    "err": "missing",
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-regular3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-plain3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-plain3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-query3",
+    "same": true,
+    "code": "NOT_FOUND",
+    "diagnostic": false,
+    "text": "FALLBACK",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-query3",
+      "ended": 1,
+      "hasError": 1
+    }
+  },
+  {
+    "variant": "fixed",
+    "mode": "insert-only",
+    "id": "inner-loader3",
+    "proto": true,
+    "raw": true,
+    "same": true,
+    "diagnostic": true,
+    "text": "TYPE_ERROR",
+    "finish": "stop",
+    "model": 2,
+    "events": [
+      "span_started",
+      "span_ended"
+    ],
+    "sqlite": {
+      "name": "inner-loader3",
+      "ended": 1,
+      "hasError": 1
+    }
+  }
+]
