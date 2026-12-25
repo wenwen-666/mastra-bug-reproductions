@@ -1,0 +1,337 @@
+[
+  {
+    "caseId": 1,
+    "validation": "default",
+    "locale": "(missing)",
+    "variant": "source",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'original': \n- locale: Invalid input: expected string, received undefined"
+  },
+  {
+    "caseId": 1,
+    "validation": "default",
+    "locale": "(missing)",
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      null
+    ],
+    "error": null
+  },
+  {
+    "caseId": 1,
+    "validation": "default",
+    "locale": "(missing)",
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'copy': \n- locale: Invalid input: expected string, received undefined"
+  },
+  {
+    "caseId": 2,
+    "validation": "default",
+    "locale": 123,
+    "variant": "source",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'original': \n- locale: Invalid input: expected string, received number"
+  },
+  {
+    "caseId": 2,
+    "validation": "default",
+    "locale": 123,
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      123
+    ],
+    "error": null
+  },
+  {
+    "caseId": 2,
+    "validation": "default",
+    "locale": 123,
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'copy': \n- locale: Invalid input: expected string, received number"
+  },
+  {
+    "caseId": 3,
+    "validation": "default",
+    "locale": "zh-CN",
+    "variant": "source",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 3,
+    "validation": "default",
+    "locale": "zh-CN",
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 3,
+    "validation": "default",
+    "locale": "zh-CN",
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 4,
+    "validation": true,
+    "locale": "(missing)",
+    "variant": "source",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'original': \n- locale: Invalid input: expected string, received undefined"
+  },
+  {
+    "caseId": 4,
+    "validation": true,
+    "locale": "(missing)",
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      null
+    ],
+    "error": null
+  },
+  {
+    "caseId": 4,
+    "validation": true,
+    "locale": "(missing)",
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'copy': \n- locale: Invalid input: expected string, received undefined"
+  },
+  {
+    "caseId": 5,
+    "validation": true,
+    "locale": 123,
+    "variant": "source",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'original': \n- locale: Invalid input: expected string, received number"
+  },
+  {
+    "caseId": 5,
+    "validation": true,
+    "locale": 123,
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      123
+    ],
+    "error": null
+  },
+  {
+    "caseId": 5,
+    "validation": true,
+    "locale": 123,
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "failed",
+    "calls": 0,
+    "persisted": [],
+    "error": "Step request context validation failed for step 'copy': \n- locale: Invalid input: expected string, received number"
+  },
+  {
+    "caseId": 6,
+    "validation": true,
+    "locale": "zh-CN",
+    "variant": "source",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 6,
+    "validation": true,
+    "locale": "zh-CN",
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 6,
+    "validation": true,
+    "locale": "zh-CN",
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 7,
+    "validation": false,
+    "locale": "(missing)",
+    "variant": "source",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      null
+    ],
+    "error": null
+  },
+  {
+    "caseId": 7,
+    "validation": false,
+    "locale": "(missing)",
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      null
+    ],
+    "error": null
+  },
+  {
+    "caseId": 7,
+    "validation": false,
+    "locale": "(missing)",
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      null
+    ],
+    "error": null
+  },
+  {
+    "caseId": 8,
+    "validation": false,
+    "locale": 123,
+    "variant": "source",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      123
+    ],
+    "error": null
+  },
+  {
+    "caseId": 8,
+    "validation": false,
+    "locale": 123,
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      123
+    ],
+    "error": null
+  },
+  {
+    "caseId": 8,
+    "validation": false,
+    "locale": 123,
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      123
+    ],
+    "error": null
+  },
+  {
+    "caseId": 9,
+    "validation": false,
+    "locale": "zh-CN",
+    "variant": "source",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 9,
+    "validation": false,
+    "locale": "zh-CN",
+    "variant": "clone",
+    "sameSchema": false,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  },
+  {
+    "caseId": 9,
+    "validation": false,
+    "locale": "zh-CN",
+    "variant": "restored",
+    "sameSchema": true,
+    "status": "success",
+    "calls": 1,
+    "persisted": [
+      "zh-CN"
+    ],
+    "error": null
+  }
+]
