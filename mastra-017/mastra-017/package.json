@@ -1,0 +1,11 @@
+{
+  "name": "mastra-017",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run routes.test.ts --no-cache",
+    "unit": "vitest run functional.test.ts --no-cache",
+    "compare": "node compare.mjs"
+  },
+  "dependencies": {"@mastra/core":"1.91.0","zod":"4.6.7","vitest":"4.0.18"}
+}

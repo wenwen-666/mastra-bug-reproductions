@@ -1,0 +1,632 @@
+[
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/bigint should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/bigint should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/bigint should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/bigint should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/nan should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/nan should validate query parameters",
+    "status": "failed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/nan should validate request body schema",
+    "status": "failed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/nan should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/number should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/number should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/number should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v3/number should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/bigint should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/bigint should validate query parameters",
+    "status": "failed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/bigint should validate request body schema",
+    "status": "failed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/bigint should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/nan should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/nan should validate query parameters",
+    "status": "failed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/nan should validate request body schema",
+    "status": "failed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/nan should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/number should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/number should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/number should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Original",
+    "test": "POST /v4/number should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/bigint should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/bigint should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/bigint should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/bigint should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/nan should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/nan should validate query parameters",
+    "status": "failed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/nan should validate request body schema",
+    "status": "failed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/nan should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/number should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/number should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/number should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v3/number should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/bigint should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/bigint should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/bigint should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/bigint should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/nan should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/nan should validate query parameters",
+    "status": "failed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/nan should validate request body schema",
+    "status": "failed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/nan should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/number should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/number should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/number should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-A",
+    "test": "POST /v4/number should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/bigint should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/bigint should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/bigint should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/bigint should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/nan should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/nan should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/nan should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/nan should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/number should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/number should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/number should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v3/number should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/bigint should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/bigint should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/bigint should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/bigint should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/nan should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/nan should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/nan should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/nan should have response schema defined for JSON endpoint",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have all 1 routes registered",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have unique paths for each method",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "Route Registration and Metadata should have OpenAPI specs for all routes",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/number should have correct route configuration",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/number should validate query parameters",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/number should validate request body schema",
+    "status": "passed"
+  },
+  {
+    "variant": "Fix-B",
+    "test": "POST /v4/number should have response schema defined for JSON endpoint",
+    "status": "passed"
+  }
+]
