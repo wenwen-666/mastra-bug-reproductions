@@ -1,0 +1,486 @@
+[
+  {
+    "provider": "custom-provider",
+    "mode": "plain",
+    "version": "original",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "custom-provider"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "toString",
+    "mode": "plain",
+    "version": "original",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "toString"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "constructor",
+    "mode": "plain",
+    "version": "original",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "constructor"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "custom-provider",
+    "mode": "plain",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "custom-provider"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "toString",
+    "mode": "plain",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "toString"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "constructor",
+    "mode": "plain",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "constructor"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "constructor",
+    "mode": "fresh",
+    "version": "original",
+    "keys": [
+      "function Object() { [native code] }"
+    ],
+    "routed": [
+      [
+        "model",
+        "constructor"
+      ]
+    ],
+    "calls": [
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "",
+        "finish": "other",
+        "reason": "Encountered error during memory observation: Unknown local model: function Object() { [native code] }"
+      }
+    ],
+    "before": "",
+    "after": ""
+  },
+  {
+    "provider": "custom-provider",
+    "mode": "fresh",
+    "version": "original",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "custom-provider"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "toString",
+    "mode": "fresh",
+    "version": "original",
+    "keys": [
+      "function toString() { [native code] }"
+    ],
+    "routed": [
+      [
+        "model",
+        "toString"
+      ]
+    ],
+    "calls": [
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "",
+        "finish": "other",
+        "reason": "Encountered error during memory observation: Unknown local model: function toString() { [native code] }"
+      }
+    ],
+    "before": "",
+    "after": ""
+  },
+  {
+    "provider": "constructor",
+    "mode": "fresh",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "constructor"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "custom-provider",
+    "mode": "fresh",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "custom-provider"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "toString",
+    "mode": "fresh",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "toString"
+      ]
+    ],
+    "calls": [
+      "actor",
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      },
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "constructor",
+    "mode": "append",
+    "version": "original",
+    "keys": [
+      "function Object() { [native code] }"
+    ],
+    "routed": [],
+    "calls": [],
+    "replies": [
+      {
+        "text": "",
+        "finish": "other",
+        "reason": "Encountered error during memory observation: Unknown local model: function Object() { [native code] }"
+      }
+    ],
+    "before": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "custom-provider",
+    "mode": "append",
+    "version": "original",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "custom-provider"
+      ]
+    ],
+    "calls": [
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.\n\n--- message boundary (2026-12-25T04:44:22.625Z) ---\n\nDate: 2026-12-24\n* 🔴 User prefers coffee at noon."
+  },
+  {
+    "provider": "toString",
+    "mode": "append",
+    "version": "original",
+    "keys": [
+      "function toString() { [native code] }"
+    ],
+    "routed": [],
+    "calls": [],
+    "replies": [
+      {
+        "text": "",
+        "finish": "other",
+        "reason": "Encountered error during memory observation: Unknown local model: function toString() { [native code] }"
+      }
+    ],
+    "before": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning."
+  },
+  {
+    "provider": "constructor",
+    "mode": "append",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "constructor"
+      ]
+    ],
+    "calls": [
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.\n\n--- message boundary (2026-12-25T04:44:23.624Z) ---\n\nDate: 2026-12-24\n* 🔴 User prefers coffee at noon."
+  },
+  {
+    "provider": "custom-provider",
+    "mode": "append",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "custom-provider"
+      ]
+    ],
+    "calls": [
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.\n\n--- message boundary (2026-12-25T04:44:24.666Z) ---\n\nDate: 2026-12-24\n* 🔴 User prefers coffee at noon."
+  },
+  {
+    "provider": "toString",
+    "mode": "append",
+    "version": "patched",
+    "keys": [],
+    "routed": [
+      [
+        "model",
+        "toString"
+      ]
+    ],
+    "calls": [
+      "observer",
+      "actor"
+    ],
+    "replies": [
+      {
+        "text": "Confirmed.",
+        "finish": "stop"
+      }
+    ],
+    "before": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.",
+    "after": "Date: 2026-12-24\n* 🔴 User prefers tea in the morning.\n\n--- message boundary (2026-12-25T04:44:24.803Z) ---\n\nDate: 2026-12-24\n* 🔴 User prefers coffee at noon."
+  }
+]
