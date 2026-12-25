@@ -1,0 +1,3141 @@
+{
+  "original": [
+    {
+      "mode": "global",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "formatText",
+      "id": "format-text",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "toString",
+      "id": "format-text",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "constructor",
+      "id": "format-text",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    }
+  ],
+  "registry": [
+    {
+      "mode": "global",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "key": "toString",
+      "id": "toString",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "toString",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "constructor",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "toString",
+      "id": "toString",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "toString",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "constructor",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "toString",
+      "id": "toString",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "toString",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "constructor",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "formatText",
+      "id": "format-text",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "toString",
+      "id": "format-text",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "constructor",
+      "id": "format-text",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 400,
+          "body": {
+            "error": "Tool is not executable"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    }
+  ],
+  "full": [
+    {
+      "mode": "global",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "key": "toString",
+      "id": "toString",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "toString",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "global",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "constructor",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "toString",
+      "id": "toString",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "toString",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "snapshot",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "constructor",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "formatText",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "toString",
+      "id": "toString",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "toString",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "direct",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "constructor",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "missing",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        []
+      ],
+      "calls": [],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "formatText",
+      "id": "format-text",
+      "listed": [
+        "formatText"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "formatText": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "toString",
+      "id": "format-text",
+      "listed": [
+        "toString"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "toString": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "alias",
+      "key": "constructor",
+      "id": "format-text",
+      "listed": [
+        "constructor"
+      ],
+      "seen": [
+        []
+      ],
+      "calls": [
+        "http",
+        "http"
+      ],
+      "result": [
+        "no result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {
+            "constructor": {
+              "id": "format-text",
+              "description": "format",
+              "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+              "requireApproval": false
+            }
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text",
+          "status": 200,
+          "body": {
+            "id": "format-text",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/format-text/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/format-text/execute",
+          "status": 404,
+          "body": {
+            "error": "Tool not found"
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "formatText",
+      "id": "formatText",
+      "listed": [],
+      "seen": [
+        [
+          "formatText"
+        ],
+        [
+          "formatText"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText",
+          "status": 200,
+          "body": {
+            "id": "formatText",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/formatText/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "toString",
+      "id": "toString",
+      "listed": [],
+      "seen": [
+        [
+          "toString"
+        ],
+        [
+          "toString"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString",
+          "status": 200,
+          "body": {
+            "id": "toString",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/toString/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    },
+    {
+      "mode": "dynamic",
+      "key": "constructor",
+      "id": "constructor",
+      "listed": [],
+      "seen": [
+        [
+          "constructor"
+        ],
+        [
+          "constructor"
+        ]
+      ],
+      "calls": [
+        "agent",
+        "http",
+        "http"
+      ],
+      "result": [
+        "got result",
+        null
+      ],
+      "responses": [
+        {
+          "path": "/api/tools",
+          "status": 200,
+          "body": {},
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor",
+          "status": 200,
+          "body": {
+            "id": "constructor",
+            "description": "format",
+            "inputSchema": "{\"json\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"],\"additionalProperties\":false}}",
+            "requireApproval": false
+          },
+          "executions": 0
+        },
+        {
+          "path": "/api/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        },
+        {
+          "path": "/api/agents/demo/tools/constructor/execute",
+          "status": 200,
+          "body": {
+            "value": "HTTP"
+          },
+          "executions": 1
+        }
+      ]
+    }
+  ]
+}
