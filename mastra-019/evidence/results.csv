@@ -1,0 +1,9 @@
+variant,listener,memory_wait,wait_ms,cancel_ms,actor_call_2_ms,finish_ms,finish_reason,actor_calls,assistant_rows
+original,normal,rejected with reason,0,121,,137,aborted,1,1
+original,blocked,resolved,201,121,779,795,stop,2,2
+memory,normal,rejected with reason,1,120,,137,aborted,1,1
+memory,blocked,rejected with reason,1,120,768,789,stop,2,2
+bridge,normal,rejected with reason,1,120,,144,aborted,1,1
+bridge,blocked,resolved,201,121,,138,aborted,1,1
+both,normal,rejected with reason,1,121,,143,aborted,1,1
+both,blocked,rejected with reason,1,121,,140,aborted,1,1

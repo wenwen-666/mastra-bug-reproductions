@@ -1,0 +1,396 @@
+[
+  {
+    "variant": "original",
+    "scenario": "normal",
+    "db": "runs/ff7511f8-d7f0-4c10-9585-f6a131c735d1.db",
+    "waitResult": "rejected with reason",
+    "waitMs": 0,
+    "aborted": true,
+    "second": {
+      "text": "",
+      "finishReason": "aborted",
+      "events": [
+        "start",
+        "abort",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        121
+      ],
+      [
+        "stream finished",
+        137
+      ],
+      [
+        "observer released",
+        673
+      ]
+    ],
+    "calls": 1,
+    "assistants": 1,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ]
+    ]
+  },
+  {
+    "variant": "original",
+    "scenario": "blocked",
+    "db": "runs/eb116774-7e15-44ae-abd5-8bf25f7266c2.db",
+    "waitResult": "resolved",
+    "waitMs": 201,
+    "aborted": true,
+    "second": {
+      "text": "OK",
+      "finishReason": "stop",
+      "events": [
+        "text-delta",
+        "text-end",
+        "step-finish",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        121
+      ],
+      [
+        "observer released",
+        675
+      ],
+      [
+        "actor call 2",
+        779
+      ],
+      [
+        "stream finished",
+        795
+      ]
+    ],
+    "calls": 2,
+    "assistants": 2,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ],
+      [
+        "assistant",
+        "OK"
+      ]
+    ]
+  },
+  {
+    "variant": "memory",
+    "scenario": "normal",
+    "db": "runs/0d32267a-c03f-4556-a723-4b36bd5e56b1.db",
+    "waitResult": "rejected with reason",
+    "waitMs": 1,
+    "aborted": true,
+    "second": {
+      "text": "",
+      "finishReason": "aborted",
+      "events": [
+        "start",
+        "abort",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        120
+      ],
+      [
+        "stream finished",
+        137
+      ],
+      [
+        "observer released",
+        671
+      ]
+    ],
+    "calls": 1,
+    "assistants": 1,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ]
+    ]
+  },
+  {
+    "variant": "memory",
+    "scenario": "blocked",
+    "db": "runs/adee5a06-b35b-4f45-bb3f-c44d6df2fefe.db",
+    "waitResult": "rejected with reason",
+    "waitMs": 1,
+    "aborted": true,
+    "second": {
+      "text": "OK",
+      "finishReason": "stop",
+      "events": [
+        "text-delta",
+        "text-end",
+        "step-finish",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        120
+      ],
+      [
+        "observer released",
+        671
+      ],
+      [
+        "actor call 2",
+        768
+      ],
+      [
+        "stream finished",
+        789
+      ]
+    ],
+    "calls": 2,
+    "assistants": 2,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ],
+      [
+        "assistant",
+        "OK"
+      ]
+    ]
+  },
+  {
+    "variant": "bridge",
+    "scenario": "normal",
+    "db": "runs/e5cca5bd-bda0-4fcb-ba14-000ac5fb4874.db",
+    "waitResult": "rejected with reason",
+    "waitMs": 1,
+    "aborted": true,
+    "second": {
+      "text": "",
+      "finishReason": "aborted",
+      "events": [
+        "start",
+        "abort",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        120
+      ],
+      [
+        "stream finished",
+        144
+      ],
+      [
+        "observer released",
+        672
+      ]
+    ],
+    "calls": 1,
+    "assistants": 1,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ]
+    ]
+  },
+  {
+    "variant": "bridge",
+    "scenario": "blocked",
+    "db": "runs/17784fe7-ea35-4b0c-b904-be58ffa3fcdb.db",
+    "waitResult": "resolved",
+    "waitMs": 201,
+    "aborted": true,
+    "second": {
+      "text": "",
+      "finishReason": "aborted",
+      "events": [
+        "start",
+        "abort",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        121
+      ],
+      [
+        "stream finished",
+        138
+      ],
+      [
+        "observer released",
+        672
+      ]
+    ],
+    "calls": 1,
+    "assistants": 1,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ]
+    ]
+  },
+  {
+    "variant": "both",
+    "scenario": "normal",
+    "db": "runs/d40f4385-b009-4c65-9545-046a725d868b.db",
+    "waitResult": "rejected with reason",
+    "waitMs": 1,
+    "aborted": true,
+    "second": {
+      "text": "",
+      "finishReason": "aborted",
+      "events": [
+        "start",
+        "abort",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        121
+      ],
+      [
+        "stream finished",
+        143
+      ],
+      [
+        "observer released",
+        672
+      ]
+    ],
+    "calls": 1,
+    "assistants": 1,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ]
+    ]
+  },
+  {
+    "variant": "both",
+    "scenario": "blocked",
+    "db": "runs/8c74f306-84bc-4ae6-81d6-2e36ae1a52fe.db",
+    "waitResult": "rejected with reason",
+    "waitMs": 1,
+    "aborted": true,
+    "second": {
+      "text": "",
+      "finishReason": "aborted",
+      "events": [
+        "start",
+        "abort",
+        "finish"
+      ]
+    },
+    "trace": [
+      [
+        "abort requested",
+        121
+      ],
+      [
+        "stream finished",
+        140
+      ],
+      [
+        "observer released",
+        672
+      ]
+    ],
+    "calls": 1,
+    "assistants": 1,
+    "rows": [
+      [
+        "user",
+        "I like the color gre"
+      ],
+      [
+        "assistant",
+        "OK"
+      ],
+      [
+        "user",
+        "Provide a new answer"
+      ]
+    ]
+  }
+]
